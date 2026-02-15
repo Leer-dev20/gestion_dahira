@@ -15,16 +15,14 @@ const Header = () => {
     <header className="border-b border-border bg-card/80 backdrop-blur-md sticky top-0 z-50">
       <div className="container mx-auto px-4 py-3 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-full gradient-hero flex items-center justify-center shadow-elegant">
-            <span className="text-primary-foreground font-display font-bold text-lg">DK</span>
-          </div>
-          <div className="hidden sm:block">
-            <h1 className="font-display font-bold text-foreground text-lg leading-tight">
-              Dahira Khidmatoul Khadim
-            </h1>
-            <p className="text-xs text-muted-foreground">Casablanca</p>
-          </div>
-        </Link>
+  <img src="public/logo.png" alt="Dahira" className="h-10 w-auto" />
+  <div className="hidden sm:block">
+    <h1 className="font-display font-bold text-foreground text-lg leading-tight">
+      Dahira Khidmatoul Khadim
+    </h1>
+    <p className="text-xs text-muted-foreground">Casablanca</p>
+  </div>
+</Link>
 
         <nav className="flex items-center gap-1">
           {navItems.map((item) => {

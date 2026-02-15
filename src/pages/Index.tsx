@@ -26,7 +26,7 @@ const Index = () => {
           <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground leading-tight mb-4">
             Dahira Khidmatoul
             <br />
-            <span className="text-gold">Khadim</span>
+            <span className="text-gold">Khidmatoul Khadim</span>
           </h1>
           <p className="text-primary-foreground/70 text-lg max-w-xl mx-auto mb-8">
             Plateforme de gestion des membres des cellules de Casablanca
